@@ -1,12 +1,18 @@
 {
   "personal": {
     "name": "Kritagya Khandelwal",
-    "title": "Software Engineer",
+    "title": "Senior Software Engineer",
     "about": "Software Engineer with expertise in Java, Python, Spring Boot, and distributed systems, currently building scalable backend platforms at a fintech unicorn, Yubi. Core contributor to the development of Yubi’s marketplace and Loan Operating System. Also, working on Agentic Layers for Orgwide AI Integration. I am a firm believer of self-written quote \"Evolution is randomness seeking betterment\" and therefore often found thinking about unprecedented possibilities.",
     "email": "kritagya.0398@gmail.com",
     "phone": "+91 8178638856",
     "location": "India",
     "resume": "https://drive.google.com/file/d/1ydSBx3cQQCHmzGFat32mUauRVVMkRAk6/view",
+    "stats": [
+      { "label": "Years of Full-time Experience", "value": "5+" },
+      { "label": "Homepage Latency Cut", "value": "5x" },
+      { "label": "Loan Filtering P95", "value": "350ms" },
+      { "label": "Microservices Powered", "value": "25+" }
+    ],
     "experience": [
       {
         "id": "yubi-sse",
@@ -192,7 +198,7 @@
       "image": "/img/pinternship_4yr.jpg",
       "pdf": "/docs/internship_cert_4th_yr.pdf",
       "category": "internship",
-      "featured": true
+      "featured": false
     },
     {
       "id": "documentor-agent",
@@ -217,7 +223,7 @@
       "github": "https://github.com/kritagya-khandelwal/ArtificialEvolutionOfAnt",
       "demo": "https://www.youtube.com/watch?v=HRsb3pedi08&list=PLB8mFamttkNfrlYAI_HQ0wXDFmejP31Om",
       "category": "academic",
-      "featured": true
+      "featured": false
     },
     {
       "id": "muno-python",
@@ -287,7 +293,7 @@
       "image": "/img/punreal_project.jpg",
       "demo": "https://youtu.be/Ta7f_Bp5Tx4",
       "category": "personal",
-      "featured": true
+      "featured": false
     }
   ],
   "blogs": [

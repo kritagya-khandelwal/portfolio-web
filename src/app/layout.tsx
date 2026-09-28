@@ -83,9 +83,6 @@ export const metadata: Metadata = {
       'max-snippet': -1,
     },
   },
-  verification: {
-    google: 'your-google-verification-code',
-  },
   themeColor: '#f59e0b',
 };
 
@@ -104,9 +101,9 @@ export default function RootLayout({
           url: 'https://kritagya.dev',
           image: 'https://kritagya.dev/img/my_ghibily_profile.png',
           sameAs: [
-            'https://www.linkedin.com/in/kritagyakhandelwal/',
-            'https://github.com/erratic-wonderer',
-            'https://twitter.com/erraticwonderer',
+            'https://www.linkedin.com/in/kritagya-khandelwal/',
+            'https://github.com/kritagya-khandelwal',
+            'https://x.com/erraticwonderer',
           ],
           jobTitle: 'Senior Software Engineer',
           worksFor: {

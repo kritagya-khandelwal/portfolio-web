@@ -57,6 +57,11 @@ export interface SocialLink {
   icon: string;
 }
 
+export interface Stat {
+  label: string;
+  value: string;
+}
+
 export interface PersonalInfo {
   name: string;
   title: string;
@@ -68,6 +73,7 @@ export interface PersonalInfo {
   experience: Experience[];
   skills: Skill[];
   social: SocialLink[];
+  stats?: Stat[];
 }
 
 export interface PortfolioData {

@@ -142,6 +142,27 @@ export default function Hero() {
                 </a>
               ))}
             </motion.div>
+
+            {/* Impact Stats */}
+            {personalInfo.stats && personalInfo.stats.length > 0 && (
+              <motion.div
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.8, delay: 1.2 }}
+                className="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-10 pt-8 border-t border-gray-200 dark:border-gray-700"
+              >
+                {personalInfo.stats.map((stat) => (
+                  <div key={stat.label} className="text-center lg:text-left">
+                    <p className="text-2xl sm:text-3xl font-bold text-amber-600">
+                      {stat.value}
+                    </p>
+                    <p className="text-xs sm:text-sm text-gray-600 dark:text-gray-400 mt-1">
+                      {stat.label}
+                    </p>
+                  </div>
+                ))}
+              </motion.div>
+            )}
           </motion.div>
 
           {/* Profile Image */}
