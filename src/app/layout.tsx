@@ -1,129 +1,59 @@
-import type { Metadata } from "next";
-import { Inter } from "next/font/google";
-import "./globals.css";
-import { ThemeProvider } from "@/contexts/ThemeContext";
-import Head from 'next/head';
+import type { Metadata, Viewport } from 'next';
+import { Archivo } from 'next/font/google';
+import './globals.css';
 
-const inter = Inter({
-  subsets: ["latin"],
-  variable: "--font-inter",
-});
+const sans = Archivo({ subsets: ['latin'], axes: ['wdth'], variable: '--font-sans' });
 
-/**
- * SEO & Social Sharing Improvements
- * - Use absolute URLs for images
- * - Add og:image:width/height
- * - Ensure all OG/Twitter tags are present and correct
- * - Add themeColor and favicon meta tags
- */
+const siteUrl = 'https://kritagya.dev';
+const title = 'Kritagya Khandelwal, Senior Software Engineer';
+const description =
+  'Senior software engineer at Yubi, building backend platforms for lending: bulk processing, data aggregation, and the context layer behind AI agents.';
 
 export const metadata: Metadata = {
-  title: "Kritagya Khandelwal - Software Engineer",
-  description: "Senior Software Engineer at Yubi. Experienced in Backend Development, AI, Frontend Development, Mobile Development, and 3D Game Development. View my portfolio, projects, and technical expertise.",
-  keywords: [
-    "Software Engineer", 
-    "Backend Development", 
-    "AI", 
-    "React", 
-    "Java", 
-    "Python", 
-    "Portfolio",
-    "Full Stack Developer",
-    "Microservices",
-    "GraphQL",
-    "MongoDB",
-    "Spring Boot",
-    "FastAPI",
-    "Machine Learning",
-    "Neural Networks"
-  ],
-  authors: [{ name: "Kritagya Khandelwal" }],
-  creator: "Kritagya Khandelwal",
-  publisher: "Kritagya Khandelwal",
-  formatDetection: {
-    email: false,
-    address: false,
-    telephone: false,
-  },
-  metadataBase: new URL('https://kritagya.dev'),
-  alternates: {
-    canonical: '/',
-  },
-  openGraph: {
-    title: "Kritagya Khandelwal - Software Engineer Portfolio",
-    description: "Senior Software Engineer at Yubi. Experienced in Backend Development, AI, Frontend Development, Mobile Development, and 3D Game Development. View my portfolio, projects, and technical expertise.",
-    url: 'https://kritagya.dev',
-    siteName: 'Kritagya Khandelwal Portfolio',
-    images: [
-      {
-        url: 'https://kritagya.dev/img/my_ghibily_profile.png',
-        width: 1200,
-        height: 630,
-        alt: 'Kritagya Khandelwal - Software Engineer, Backend, AI, Portfolio',
-      },
-    ],
-    locale: "en_US",
-    type: "website",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Kritagya Khandelwal - Software Engineer Portfolio",
-    description: "Senior Software Engineer at Yubi. Experienced in Backend Development, AI, Frontend Development, Mobile Development, and 3D Game Development.",
-    creator: "@erraticwonderer",
-    images: ['https://kritagya.dev/img/my_ghibily_profile.png'],
-  },
-  robots: {
-    index: true,
-    follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-      'max-video-preview': -1,
-      'max-image-preview': 'large',
-      'max-snippet': -1,
-    },
-  },
-  themeColor: '#f59e0b',
+  metadataBase: new URL(siteUrl),
+  title,
+  description,
+  authors: [{ name: 'Kritagya Khandelwal' }],
+  alternates: { canonical: '/' },
+  openGraph: { title, description, url: siteUrl, siteName: 'Kritagya Khandelwal', locale: 'en_US', type: 'website' },
+  twitter: { card: 'summary_large_image', title, description, creator: '@erraticwonderer' },
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export const viewport: Viewport = {
+  themeColor: [
+    { media: '(prefers-color-scheme: light)', color: '#f0f0ee' },
+    { media: '(prefers-color-scheme: dark)', color: '#1b1a1d' },
+  ],
+};
+
+// Runs before first paint, so the page never flashes the wrong theme.
+const themeScript = `(function(){var t=null;try{t=localStorage.getItem('theme')}catch(e){}if(t==='dark'||(t!=='light'&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('dark')})()`;
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: 'Kritagya Khandelwal',
+  url: siteUrl,
+  image: `${siteUrl}/img/portrait.jpg`,
+  jobTitle: 'Senior Software Engineer',
+  worksFor: { '@type': 'Organization', name: 'Yubi' },
+  sameAs: [
+    'https://www.linkedin.com/in/kritagya-khandelwal/',
+    'https://github.com/kritagya-khandelwal',
+    'https://x.com/erraticwonderer',
+  ],
+};
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={inter.variable}>
-      <Head>
-        <script type="application/ld+json" suppressHydrationWarning dangerouslySetInnerHTML={{ __html: JSON.stringify({
-          '@context': 'https://schema.org',
-          '@type': 'Person',
-          name: 'Kritagya Khandelwal',
-          url: 'https://kritagya.dev',
-          image: 'https://kritagya.dev/img/my_ghibily_profile.png',
-          sameAs: [
-            'https://www.linkedin.com/in/kritagya-khandelwal/',
-            'https://github.com/kritagya-khandelwal',
-            'https://x.com/erraticwonderer',
-          ],
-          jobTitle: 'Senior Software Engineer',
-          worksFor: {
-            '@type': 'Organization',
-            name: 'Yubi',
-          },
-          description: 'Senior Software Engineer at Yubi. Experienced in Backend Development, AI, Frontend Development, Mobile Development, and 3D Game Development.'
-        }) }} />
-        <script type="application/ld+json" suppressHydrationWarning dangerouslySetInnerHTML={{ __html: JSON.stringify({
-          '@context': 'https://schema.org',
-          '@type': 'WebSite',
-          url: 'https://kritagya.dev',
-          name: 'Kritagya Khandelwal Portfolio',
-          description: 'Portfolio of Kritagya Khandelwal, Senior Software Engineer at Yubi, specializing in Backend, AI, and Full Stack Development.'
-        }) }} />
-      </Head>
-      <body className="antialiased">
-        <ThemeProvider>
-          {children}
-        </ThemeProvider>
+    <html lang="en" className={sans.variable} suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      </head>
+      {/* Extensions such as ColorZilla add attributes to body before hydration. */}
+      <body className="font-sans antialiased" suppressHydrationWarning>
+        {children}
       </body>
     </html>
   );

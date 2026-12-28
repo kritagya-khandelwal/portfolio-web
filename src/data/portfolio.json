@@ -1,403 +1,463 @@
 {
-  "personal": {
-    "name": "Kritagya Khandelwal",
-    "title": "Senior Software Engineer",
-    "about": "Software Engineer with expertise in Java, Python, Spring Boot, and distributed systems, currently building scalable backend platforms at a fintech unicorn, Yubi. Core contributor to the development of Yubi’s marketplace and Loan Operating System. Also, working on Agentic Layers for Orgwide AI Integration. I am a firm believer of self-written quote \"Evolution is randomness seeking betterment\" and therefore often found thinking about unprecedented possibilities.",
-    "email": "kritagya.0398@gmail.com",
-    "phone": "+91 8178638856",
-    "location": "India",
-    "resume": "https://drive.google.com/file/d/1ydSBx3cQQCHmzGFat32mUauRVVMkRAk6/view",
-    "stats": [
-      { "label": "Years of Full-time Experience", "value": "5+" },
-      { "label": "Homepage Latency Cut", "value": "5x" },
-      { "label": "Loan Filtering P95", "value": "350ms" },
-      { "label": "Microservices Powered", "value": "25+" }
-    ],
-    "experience": [
-      {
-        "id": "yubi-sse",
-        "company": "Yubi",
-        "position": "Senior Software Engineer",
-        "duration": "Oct 2023 - Present",
-        "description": "Now leading the platform side of things. Built a Context Graph layer that powers our agentic systems and made production debugging 3x faster. Designed a Bulk Framework that runs multi-million CSV requests reliably on Temporal, and a Data Collator aggregation engine that crunches millions of rows across 25+ microservices. Also re-engineered loan filtering from 3000ms to 350ms (P95), unblocking same-day processing for 10k+ loans. Bulk Framework and Data Collator now power 10+ services across 3 teams, and I run internal tech talks to spread the practices behind them.",
-        "technologies": ["Java", "Springboot", "Temporal", "Kafka", "MongoDB", "Elasticsearch", "Agentic AI", "Context Graph", "LangGraph", "Claude Code"],
-        "link": "https://go-yubi.com",
-        "type": "full-time"
-      },
-      {
-        "id": "yubi-se",
-        "company": "Yubi",
-        "position": "Software Engineer",
-        "duration": "July 2022 - Sep 2023",
-        "description": "Joined to build Yubi's Marketplace and Loan Operating System as microservices. Cut homepage latency by 5x with a CQRS setup and GraphQL aggregation.",
-        "technologies": ["Java", "Springboot", "Kafka", "MongoDB", "Elasticsearch", "GraphQL", "CQRS"],
-        "link": "https://go-yubi.com",
-        "type": "full-time"
-      },
-      {
-        "id": "314e",
-        "company": "314e",
-        "position": "Software Engineer",
-        "duration": "June 2021 - June 2022",
-        "description": "Built backend services with FastAPI, PostgreSQL and RabbitMQ, and secured the product with OAuth 2.0 and RBAC. Also automated accessibility validation for auto-generated web pages by traversing DOM and CSSOM trees in Python.",
-        "technologies": ["Python", "FastAPI", "PostgreSQL", "RabbitMQ", "OAuth 2.0", "RBAC"],
-        "link": "https://www.314e.com",
-        "type": "full-time"
-      },
-      {
-        "id": "growthgear",
-        "company": "GrowthGear",
-        "position": "Software Development Intern",
-        "duration": "Dec 2020 - May 2021",
-        "description": "Developed frontend with ReactJS and implemented real-time communication using socket.io. Created server-side APIs with Node.js, ExpressJS, MongoDB, and REST architecture.",
-        "technologies": ["ReactJS", "Node.js", "ExpressJS", "MongoDB", "Socket.io", "Redis"],
-        "link": "https://growthgear.in",
-        "type": "internship"
-      }, {
-        "id": "destiny",
-        "company": "Destiny Design",
-        "position": "Software Development Intern",
-        "duration": "June 2020 - July 2020",
-        "description": "Worked as a full-stack developer. Developed Facebook Instant Game from Scratch. Deployed backend webhook on AWS EC2 instance using apache server. Built Frontend using Javascript, JQuery, DOM with integrating Facebook Instant Games, Messanger APIs to the app, and made the app live for public users.",
-        "technologies": ["Javascript", "JQuery", "Node.js", "AWS EC2", "Facebook APIs"],
-        "link": "https://destinydesign.com",
-        "type": "internship"
-      }, {
-        "id": "airtel",
-        "company": "Airtel",
-        "position": "Software Development Intern",
-        "duration": "June 2019 - July 2019",
-        "description": "Worked on RHEL physical servers. Automated the OS installation with the help of anaconda file, Mount point syncing between two servers for critical data backups. Apache Server installation in RHEL 7 server and hosting a webpage.",
-        "technologies": ["RHEL", "Anaconda", "Apache", "SSH", "Mount-point Syncing"],
-        "link": "https://airtel.com",
-        "type": "internship"
-      }
-    ],
-    "skills": [
-      {
-        "category": "Programming Languages",
-        "technologies": ["Java", "Python", "JavaScript", "C++"]
-      },
-      {
-        "category": "Frameworks",
-        "technologies": ["Springboot", "FastAPI", "ExpressJS", "React", "FastMCP", "Temporal"]
-      },
-      {
-        "category": "Artificial Intelligence",
-        "technologies": ["FastMCP", "LangGraph", "Neural Networks", "Genetic Algorithm", "Claude Code", "Agentic AI"]
-      },
-      {
-        "category": "Databases & Messaging",
-        "technologies": ["MongoDB", "PostgreSQL", "Elasticsearch", "Redis", "Kafka", "RabbitMQ"]
-      },
-      {
-        "category": "Tools & Platform",
-        "technologies": ["Docker", "Git", "AWS", "Jenkins", "Unreal Engine", "Blender"]
-      }
-    ],
-    "social": [
-      {
-        "platform": "GitHub",
-        "url": "https://github.com/kritagya-khandelwal",
-        "icon": "github"
-      },
-      {
-        "platform": "LinkedIn",
-        "url": "https://www.linkedin.com/in/kritagya-khandelwal/",
-        "icon": "linkedin"
-      },
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/kritagyakhandelwal/",
-        "icon": "instagram"
-      },
-      {
-        "platform": "Twitter",
-        "url": "https://x.com/erraticwonderer",
-        "icon": "twitter"
-      },
-      {
-        "platform": "Facebook",
-        "url": "https://www.facebook.com/kritagya.khandelwal",
-        "icon": "facebook"
-      },
-      {
-        "platform": "AngelList",
-        "url": "https://angel.co/kritagya-khandelwal",
-        "icon": "angellist"
-      }
-    ]
-  },
-  "services": [
+  "name": "Kritagya Khandelwal",
+  "title": "Senior Software Engineer",
+  "location": "India",
+  "email": "kritagya.0398@gmail.com",
+  "resume": "https://drive.google.com/file/d/1ydSBx3cQQCHmzGFat32mUauRVVMkRAk6/view",
+  "intro": [
+    "I'm a senior software engineer at Yubi, where I build backend platforms for lending: bulk processing, data aggregation, and the context layer behind our AI agents.",
+    "I work mostly in Java and Python. Before Yubi I built backend services at 314e."
+  ],
+  "links": [
     {
-      "id": "backend",
-      "title": "Backend Development",
-      "description": "I am mostly working on the Backend part of the Software systems. I have working on multiple languages: Java, Python, Javascript and Ruby. Frameworks I have used: SpringBoot, FastAPI, ExpressJS and ROR. I have worked on multiple Database and messaging Queues: Postgres, MongoDB, Elasticsearch, Kafka, RabbitMQ.",
-      "icon": "server",
-      "highlight": true
+      "label": "GitHub",
+      "url": "https://github.com/kritagya-khandelwal"
     },
     {
-      "id": "ai",
-      "title": "Artificial Intelligence",
-      "description": "Since my college days I have been very curious about AI and did my major project as well in the same field. where I have used Neural Networks and Genetic Algorithm to simulate Evolution of Ants. Now I am also exploring Agentic AI and created some projects with that as well, more coming.",
-      "icon": "brain",
-      "highlight": true
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/kritagya-khandelwal/"
     },
     {
-      "id": "frontend",
-      "title": "Frontend Development",
-      "description": "In my internships I got chance to work on Frontend where I first worked on venila Javascript, JQuery and then worked with sophisticated frameworks like ReactJS. I love doing side projects, I try to present the work once in a while and for that purposes I work Frontend mostly.",
-      "icon": "monitor",
-      "highlight": false
+      "label": "Medium",
+      "url": "https://medium.com/@kritagya.0398"
+    }
+  ],
+  "work": [
+    {
+      "title": "Loan filtering went from 3000ms to 350ms",
+      "description": "I re-engineered how loans are filtered. At P95 it is now more than 8x faster, which unblocked same-day processing for over 10,000 loans."
     },
     {
-      "id": "mobile",
-      "title": "Mobile Development",
-      "description": "Developed a couple of android apps for flight booking for The Ministry of Aviation under Smart India Hackathon 2019. Also developed a music player app during my training in the first year. Used both java and Kotlin for development. Also, explored react-native a bit",
-      "icon": "smartphone",
-      "highlight": false
+      "title": "Analytics Lake crunches 2.5 million loans in 7 minutes",
+      "description": "Heavy fintech analytics, computed on the fly over data spread across more than 50 microservices. The data is hydrated in batches into Parquet files on S3, and DuckDB queries them on demand."
     },
     {
-      "id": "gaming",
-      "title": "3D Game Development",
-      "description": "Explored my interest in 3-D gaming by simulating my hostel digitally, using Unreal Engine for level development and blender for 3-D object development. Check out the work section to see its demonstration.",
-      "icon": "gamepad-2",
-      "highlight": false
+      "title": "Bulk Framework runs CSVs with millions of rows",
+      "description": "Built on Temporal, so multi-million-row requests finish reliably. Together with Data Collator, it powers more than 10 services across 3 teams."
+    },
+    {
+      "title": "Context Graph made debugging 3x faster",
+      "description": "It is the context layer behind Yubi's agentic systems, and production issues are now debugged three times as fast."
+    },
+    {
+      "title": "Data Collator combines data from 25+ services",
+      "description": "An aggregation engine that processes millions of rows across more than 25 microservices."
+    }
+  ],
+  "experience": [
+    {
+      "company": "Yubi",
+      "url": "https://go-yubi.com",
+      "position": "Senior Software Engineer",
+      "duration": "Oct 2023 – Present",
+      "points": [
+        "Built the Context Graph layer that powers our agentic systems and made production debugging 3x faster.",
+        "Designed the Bulk Framework, which runs multi-million-row CSV requests reliably on Temporal.",
+        "Built Data Collator, an aggregation engine for millions of rows across 25+ microservices.",
+        "Built Analytics Lake, which runs on-the-fly analytics across 2.5 million loans in 7 minutes: data from 50+ microservices is hydrated in batches into Parquet on S3, and DuckDB queries it.",
+        "Re-engineered loan filtering from 3000ms to 350ms at P95, unblocking same-day processing for 10,000+ loans.",
+        "Bulk Framework and Data Collator now power 10+ services across 3 teams.",
+        "Work on agentic layers for org-wide AI integration.",
+        "Run internal tech talks to spread the practices behind these systems."
+      ],
+      "start": "2023-10",
+      "end": null,
+      "tech": "Java, Spring Boot, Temporal, Kafka, MongoDB, Elasticsearch, Agentic AI, Context Graph, LangGraph, Claude Code"
+    },
+    {
+      "company": "Yubi",
+      "url": "https://go-yubi.com",
+      "position": "Software Engineer",
+      "duration": "Jul 2022 – Sep 2023",
+      "points": [
+        "Built microservices for the Marketplace and the Loan Operating System.",
+        "Made the homepage 5x faster with CQRS and GraphQL aggregation."
+      ],
+      "start": "2022-07",
+      "end": "2023-09",
+      "tech": "Java, Spring Boot, Kafka, MongoDB, Elasticsearch, GraphQL, CQRS"
+    },
+    {
+      "company": "314e",
+      "url": "https://www.314e.com",
+      "position": "Software Engineer",
+      "duration": "Jun 2021 – Jun 2022",
+      "points": [
+        "Built backend services with FastAPI, PostgreSQL and RabbitMQ, secured with OAuth 2.0 and RBAC.",
+        "Automated accessibility checks for generated web pages by traversing DOM and CSSOM trees."
+      ],
+      "start": "2021-06",
+      "end": "2022-06",
+      "tech": "Python, FastAPI, PostgreSQL, RabbitMQ, OAuth 2.0, RBAC"
+    }
+  ],
+  "internships": [
+    {
+      "company": "GrowthGear",
+      "summary": "Built the frontend in React with real-time communication over Socket.io, and the REST APIs in Node.js, Express and MongoDB.",
+      "duration": "Dec 2020 – May 2021",
+      "start": "2020-12",
+      "end": "2021-05",
+      "tech": "ReactJS, Node.js, ExpressJS, MongoDB, Socket.io, Redis",
+      "url": "https://growthgear.in"
+    },
+    {
+      "company": "Destiny Design",
+      "summary": "Worked full stack on a Facebook Instant Game from scratch: the frontend, the Messenger integration, and a webhook deployed on AWS EC2. It went live for public users.",
+      "duration": "Jun – Jul 2020",
+      "start": "2020-06",
+      "end": "2020-07",
+      "tech": "Javascript, JQuery, Node.js, AWS EC2, Facebook APIs",
+      "url": "https://destinydesign.com"
+    },
+    {
+      "company": "Airtel",
+      "summary": "Worked on physical RHEL servers: automated OS installs, synced mount points between servers for critical backups, and set up Apache.",
+      "duration": "Jun – Jul 2019",
+      "start": "2019-06",
+      "end": "2019-07",
+      "tech": "RHEL, Anaconda, Apache, SSH, Mount-point Syncing",
+      "url": "https://airtel.com"
+    }
+  ],
+  "writing": [
+    {
+      "title": "Stop If-Else Chaos: Use the Strategy Pattern Instead",
+      "url": "https://medium.com/@kritagya.0398/stop-if-else-chaos-use-the-strategy-pattern-instead-b9e7b02f84f5",
+      "date": "Apr 2026",
+      "image": "https://miro.medium.com/v2/resize:fit:1400/format:webp/1*htnDWtDI_R8RdEBvKUJatQ.png",
+      "description": "Starts from a naive if-else implementation and refactors it step by step into a modular, extensible design, with Java examples.",
+      "read": "4 min read",
+      "tags": "Strategy Design Pattern, LLD, Clean Code, Java"
+    },
+    {
+      "title": "CRUD to CQRS: Evolving Your System Design for Fast Reads",
+      "url": "https://medium.com/@kritagya.0398/crud-to-cqrs-evolving-your-system-design-for-fast-reads-351d714a368e",
+      "date": "Jul 2025",
+      "image": "https://miro.medium.com/v2/resize:fit:1400/format:webp/1*VnGkqSMNnKAcC419OTQusA.png",
+      "description": "How Command Query Responsibility Segregation works in microservices, with practical examples and performance considerations.",
+      "read": "3 min read",
+      "tags": "CQRS, Microservices, Architecture, Event Sourcing, Java"
+    },
+    {
+      "title": "Customizing Spring Security in SpringBoot WebFlux Services",
+      "url": "https://medium.com/@kritagya.0398/customizing-spring-security-in-springboot-webflux-services-25013db189c6",
+      "date": "Jan 2024",
+      "image": "https://miro.medium.com/v2/resize:fit:1400/format:webp/1*sN4HeDdZwcRGlfVgH3HTMg.png",
+      "description": "Implementing and customizing Spring Security in reactive Spring Boot services, from authentication to authorization.",
+      "read": "8 min read",
+      "tags": "Spring Security, WebFlux, SpringBoot, Reactive Programming, Java"
     }
   ],
   "projects": [
     {
-      "id": "internship-2yr",
-      "title": "RHEL Server Management",
-      "subtitle": "Airtel Internship",
-      "description": "Managed RHEL physical servers and automated OS installation using Anaconda file. Synchronized mount points for critical data backups between servers. Installed and configured Apache server on RHEL 7 to host webpages.",
-      "technologies": ["RHEL", "Anaconda", "Apache", "SSH", "Mount-point Syncing"],
-      "image": "/img/pinternship_2yr.jpg",
-      "pdf": "/docs/internship_cert.pdf",
-      "category": "internship",
-      "featured": false
-    },
-    {
-      "id": "internship-3yr",
-      "title": "Facebook Instant Game",
-      "subtitle": "Destiny Design Internship",
-      "description": "Full-stack development of a Facebook Instant Game from scratch. Deployed backend webhook on AWS EC2 using Apache server, openSSL, and Node.js. Integrated Facebook Instant Games and Messenger APIs.",
-      "technologies": ["JavaScript", "JQuery", "Node.js", "AWS EC2", "Facebook APIs"],
-      "image": "/img/pinternship_3yr.jpg",
-      "pdf": "/docs/internship_cert_3rd_yr.pdf",
-      "demo": "https://youtu.be/MFfyV_wfVl8",
-      "category": "internship",
-      "featured": false
-    },
-    {
-      "id": "internship-4yr",
-      "title": "Real-time Communication Platform",
-      "subtitle": "GrowthGear Internship",
-      "description": "Developed frontend with ReactJS and implemented real-time communication using socket.io. Created server-side APIs with Node.js, ExpressJS, MongoDB, and REST architecture. Improved backend performance by integrating Redis caching.",
-      "technologies": ["ReactJS", "Node.js", "ExpressJS", "MongoDB", "Socket.io", "Redis"],
-      "image": "/img/pinternship_4yr.jpg",
-      "pdf": "/docs/internship_cert_4th_yr.pdf",
-      "category": "internship",
-      "featured": false
-    },
-    {
-      "id": "documentor-agent",
       "title": "DocumentorAI",
-      "subtitle": "AI Agent for Documentation",
-      "description": "An AI agent that analyzes codebases and generates comprehensive documentation with layered understanding of project components and their relationships.",
-      "technologies": ["Python", "LangGraph", "AgenticAI"],
-      "image": "/img/pdocumentor_agent.png",
-      "pdf": "/docs/DocumentorAI.pdf",
-      "github": "https://github.com/kritagya-khandelwal/documentor-agent",
-      "category": "personal",
-      "featured": true
+      "description": "An AI agent that reads a codebase and writes layered documentation for its components and how they relate.",
+      "tech": "Python, LangGraph",
+      "links": [
+        {
+          "label": "Code",
+          "url": "https://github.com/kritagya-khandelwal/documentor-agent"
+        },
+        {
+          "label": "Sample output",
+          "url": "/docs/DocumentorAI.pdf"
+        }
+      ],
+      "image": "/img/projects/documentor.webp",
+      "start": "2025-06"
     },
     {
-      "id": "ae-ant",
+      "title": "Digital Himgiri",
+      "description": "A walkable 3D recreation of my college hostel, textured from photos of the real place.",
+      "tech": "Unreal Engine 4, Blender",
+      "links": [
+        {
+          "label": "Video",
+          "url": "https://youtu.be/Ta7f_Bp5Tx4"
+        }
+      ],
+      "image": "/img/projects/hostel.webp",
+      "start": "2020-05"
+    },
+    {
       "title": "Artificial Evolution of Artificial Ant",
-      "subtitle": "AI Simulation Project",
-      "description": "Simulated an artificial environment where an ant navigates to find and eat food. Used Neural Networks and Genetic Algorithm to simulate Evolution of Ants.",
-      "technologies": ["AI", "Neural Networks", "Genetic Algorithm", "Python", "Blender"],
-      "image": "/img/aeAnt.png",
-      "pdf": "/docs/Major_project.pdf",
-      "github": "https://github.com/kritagya-khandelwal/ArtificialEvolutionOfAnt",
-      "demo": "https://www.youtube.com/watch?v=HRsb3pedi08&list=PLB8mFamttkNfrlYAI_HQ0wXDFmejP31Om",
-      "category": "academic",
-      "featured": false
+      "description": "A simulated world where ants learn to find food, using a neural network evolved with a genetic algorithm.",
+      "tech": "Python, Blender",
+      "links": [
+        {
+          "label": "Video",
+          "url": "https://www.youtube.com/watch?v=HRsb3pedi08&list=PLB8mFamttkNfrlYAI_HQ0wXDFmejP31Om"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/kritagya-khandelwal/ArtificialEvolutionOfAnt"
+        },
+        {
+          "label": "Slides",
+          "url": "/docs/Major_project.pdf"
+        }
+      ],
+      "image": "/img/projects/ant.webp",
+      "start": "2020-12",
+      "short": "Artificial Ant"
     },
     {
-      "id": "muno-python",
-      "title": "Multi-Player Uno Game: Muno",
-      "subtitle": "Python Game Development",
-      "description": "Multi-player Uno game supporting simultaneous players under server-client architecture using TCP protocol. Developed with Python's pygame module and implemented multi-threading.",
-      "technologies": ["Python", "Pygame", "TCP", "Multi-threading"],
-      "image": "/img/pMUNO_Game.jpg",
-      "github": "https://github.com/kritagya-khandelwal/M_UNO",
-      "demo": "https://youtu.be/-ayEV7xKrQs",
-      "category": "personal",
-      "featured": false
+      "title": "Muno",
+      "description": "A multiplayer card game with a threaded client-server design over TCP.",
+      "tech": "Python, Pygame",
+      "links": [
+        {
+          "label": "Video",
+          "url": "https://youtu.be/-ayEV7xKrQs"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/kritagya-khandelwal/M_UNO"
+        }
+      ],
+      "image": "/img/projects/muno.webp",
+      "start": "2020-05"
     },
     {
-      "id": "course-fair",
-      "title": "CourseFair Platform",
-      "subtitle": "Educational Platform",
-      "description": "A comprehensive educational platform for course management and student interaction.",
-      "technologies": ["ReactJS", "Node.js", "MongoDB", "Socket.io"],
-      "image": "/img/CourseFair.png",
-      "github": "https://github.com/kritagya-khandelwal/CourseFair",
-      "demo": "https://youtu.be/mvlsdNvSQMc",
-      "category": "personal",
-      "featured": false
+      "title": "CourseFair",
+      "description": "An educational platform for finding and managing courses.",
+      "tech": "React, Node.js, MongoDB, Socket.io",
+      "links": [
+        {
+          "label": "Video",
+          "url": "https://youtu.be/mvlsdNvSQMc"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/kritagya-khandelwal/CourseFair"
+        }
+      ],
+      "image": "/img/projects/coursefair.webp",
+      "start": "2020-12"
     },
     {
-      "id": "secrets",
-      "title": "Secrets - Social Platform",
-      "subtitle": "Anonymous Social Network",
-      "description": "An anonymous social networking platform where users can share secrets and thoughts anonymously.",
-      "technologies": ["JavaScript", "JQuery", "Node.js", "MongoDB"],
-      "image": "/img/Secrets.jpg",
-      "github": "https://github.com/kritagya-khandelwal/Secrets",
-      "demo": "https://youtu.be/tS7RNWLOD9A",
-      "category": "personal",
-      "featured": false
+      "title": "Secrets",
+      "description": "An anonymous social network for sharing secrets and thoughts.",
+      "tech": "JavaScript, jQuery, Node.js, MongoDB",
+      "links": [
+        {
+          "label": "Video",
+          "url": "https://youtu.be/tS7RNWLOD9A"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/kritagya-khandelwal/Secrets"
+        }
+      ],
+      "image": "/img/projects/secrets.webp"
     },
     {
-      "id": "rcs-android",
-      "title": "Flight Booking Android App",
-      "subtitle": "Smart India Hackathon 2019",
-      "description": "Project done for Ministry of Civil Aviation during Smart India Hackathon 2019. Designed to provide transparency on subsidy distribution ensuring eligibility.",
-      "technologies": ["Java", "Android Studio", "XML", "GIMP"],
-      "image": "/img/pAndroid_app.jpg",
-      "demo": "https://youtu.be/P-Mmpb_uovg",
-      "category": "academic",
-      "featured": false
+      "title": "Flight booking app",
+      "description": "Built for the Ministry of Civil Aviation at Smart India Hackathon 2019, to make subsidy distribution and eligibility transparent.",
+      "tech": "Java, Android Studio, XML, GIMP",
+      "links": [
+        {
+          "label": "Video",
+          "url": "https://youtu.be/P-Mmpb_uovg"
+        }
+      ],
+      "image": "/img/projects/flights.webp",
+      "start": "2019-03"
     },
     {
-      "id": "flappy-bird",
-      "title": "Flappy Bird Clone",
-      "subtitle": "Game Development",
-      "description": "A clone of the popular Flappy Bird game developed as a learning project.",
-      "technologies": ["JavaScript", "HTML5 Canvas", "CSS3"],
-      "image": "/img/flappy_bird.png",
-      "demo": "https://youtu.be/Lc88mDFq5sE",
-      "github": "https://github.com/kritagya-khandelwal/flappy_bird_learning_AI",
-      "category": "personal",
-      "featured": false
+      "title": "Flappy Bird learning AI",
+      "description": "A clone of the game in which an AI learns to play over successive generations.",
+      "tech": "Python, Pygame",
+      "links": [
+        {
+          "label": "Video",
+          "url": "https://youtu.be/Lc88mDFq5sE"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/kritagya-khandelwal/flappy_bird_learning_AI"
+        }
+      ],
+      "image": "/img/projects/flappy.webp",
+      "start": "2020-11"
     },
     {
-      "id": "unreal-project",
-      "title": "3-D Map of my Hostel: Digital Himgiri",
-      "subtitle": "3D Environment Simulation",
-      "description": "Digital simulation of a hostel environment. Used Unreal Engine 4 for level development and Blender for 3D model creation. Applied real object images for realistic materials.",
-      "technologies": ["Unreal Engine 4", "Blender", "3D Modeling"],
-      "image": "/img/punreal_project.jpg",
-      "demo": "https://youtu.be/Ta7f_Bp5Tx4",
-      "category": "personal",
-      "featured": false
+      "title": "Real-time communication platform",
+      "description": "Built at GrowthGear: a React frontend with Socket.io messaging, REST APIs, and Redis caching to speed up the backend.",
+      "tech": "React, Node.js, Express, MongoDB, Socket.io, Redis",
+      "links": [
+        {
+          "label": "Certificate",
+          "url": "/docs/internship_cert_4th_yr.pdf"
+        }
+      ],
+      "start": "2020-12",
+      "end": "2021-05",
+      "short": "Real-time platform"
+    },
+    {
+      "title": "Facebook Instant Game",
+      "description": "Built at Destiny Design: a full-stack game using the Instant Games and Messenger APIs, with its webhook on AWS EC2.",
+      "tech": "JavaScript, jQuery, Node.js, AWS EC2",
+      "links": [
+        {
+          "label": "Video",
+          "url": "https://youtu.be/MFfyV_wfVl8"
+        },
+        {
+          "label": "Certificate",
+          "url": "/docs/internship_cert_3rd_yr.pdf"
+        }
+      ],
+      "start": "2020-06",
+      "end": "2020-07"
+    },
+    {
+      "title": "RHEL server management",
+      "description": "Built at Airtel: automated OS installs with Anaconda, mount-point syncing for critical backups, and an Apache server.",
+      "tech": "RHEL, Anaconda, Apache, SSH",
+      "links": [
+        {
+          "label": "Certificate",
+          "url": "/docs/internship_cert.pdf"
+        }
+      ],
+      "start": "2019-06",
+      "end": "2019-07"
     }
   ],
-  "blogs": [
+  "skills": [
     {
-      "id": "spring-security-webflux",
-      "title": "Customizing Spring Security in SpringBoot WebFlux Services",
-      "description": "A comprehensive guide on implementing and customizing Spring Security in reactive SpringBoot WebFlux services, covering authentication, authorization, and security best practices.",
-      "url": "https://medium.com/@kritagya.0398/customizing-spring-security-in-springboot-webflux-services-25013db189c6",
-      "platform": "Medium",
-      "publishedDate": "2024-01-15",
-      "readTime": "8 min read",
-      "image": "https://miro.medium.com/v2/resize:fit:1400/format:webp/1*sN4HeDdZwcRGlfVgH3HTMg.png",
-      "tags": ["Spring Security", "WebFlux", "SpringBoot", "Reactive Programming", "Java"],
-      "featured": true
+      "title": "Backend",
+      "description": "My main work. Java, Python, JavaScript and Ruby, with Spring Boot, FastAPI, Express and Rails.",
+      "tools": "Java, Python, Ruby, Spring Boot, FastAPI, Express, Rails, Temporal, GraphQL"
     },
     {
-      "id": "design-patterns-strategy",
-      "title": "Stop If-Else Chaos: Use the Strategy Pattern Instead",
-      "description": "This blog explores the Strategy Design Pattern through a practical, problem-driven approach. Starting from a naive if-else implementation, we progressively refactor it into a modular, extensible design using strategies—backed by clear Java code examples and real-world scenarios.",
-      "url": "https://medium.com/@kritagya.0398/stop-if-else-chaos-use-the-strategy-pattern-instead-b9e7b02f84f5",
-      "platform": "Medium",
-      "publishedDate": "2026-04-24",
-      "readTime": "4 min read",
-      "image": "https://miro.medium.com/v2/resize:fit:1400/format:webp/1*htnDWtDI_R8RdEBvKUJatQ.png",
-      "tags": ["Strategy Design Pattern", "LLD", "Clean Code", "Java"],
-      "featured": true
+      "title": "Data and messaging",
+      "description": "Storage, search, caching and queues behind the services I build.",
+      "tools": "MongoDB, PostgreSQL, Elasticsearch, Redis, Kafka, RabbitMQ"
     },
     {
-      "id": "microservices-cqrs",
-      "title": "CRUD to CQRS: Evolving Your System Design for Fast Reads",
-      "description": "Deep dive into Command Query Responsibility Segregation (CQRS) pattern implementation in microservices, with practical examples and performance considerations.",
-      "url": "https://medium.com/@kritagya.0398/crud-to-cqrs-evolving-your-system-design-for-fast-reads-351d714a368e",
-      "platform": "Medium",
-      "publishedDate": "2025-07-06",
-      "readTime": "3 min read",
-      "image": "https://miro.medium.com/v2/resize:fit:1400/format:webp/1*VnGkqSMNnKAcC419OTQusA.png",
-      "tags": ["CQRS", "Microservices", "Architecture", "Event Sourcing", "Java"],
-      "featured": true
+      "title": "AI and agents",
+      "description": "From neural networks and genetic algorithms in college to agentic systems at work.",
+      "tools": "LangGraph, FastMCP, Claude Code, RAG, neural networks, genetic algorithms"
+    },
+    {
+      "title": "Frontend",
+      "description": "Vanilla JavaScript and jQuery first, then React. I use it to present my side projects.",
+      "tools": "JavaScript, React, jQuery, Socket.io"
+    },
+    {
+      "title": "Mobile",
+      "description": "A flight booking app for Smart India Hackathon 2019 and a music player, in Java and Kotlin, with some React Native.",
+      "tools": "Java, Kotlin, Android, React Native"
+    },
+    {
+      "title": "3D and games",
+      "description": "A digital copy of my hostel, with levels in Unreal Engine and models in Blender.",
+      "tools": "Unreal Engine, Blender, Pygame, C++"
+    },
+    {
+      "title": "Tools and platform",
+      "description": "What everything above is built and shipped with.",
+      "tools": "Docker, Git, AWS, Jenkins, Linux"
     }
   ],
   "certificates": [
     {
-      "id": "agentic-ai",
       "title": "The Complete Agentic AI Engineering Course (2025)",
       "issuer": "Udemy",
       "date": "June 20, 2025",
-      "image": "/img/certificate-agentic-ai.png",
-      "url": "https://ude.my/UC-8987a7e8-58c1-43d9-9d1c-fbb8fabd02bc"
+      "note": "",
+      "url": "https://ude.my/UC-8987a7e8-58c1-43d9-9d1c-fbb8fabd02bc",
+      "image": "/img/certificates/agentic-ai.webp"
     },
     {
-      "id": "google-kickstart-2022",
-      "title": "Google Kick Start 2022 - Round C",
-      "issuer": "Google Coding Competitions",
-      "date": "May 29, 2022",
-      "image": "/img/certificate-google-kickstart.png",
-      "url": "https://codingcompetitions.withgoogle.com/kickstart/certificate/summary/00000000008caba4"
-    },
-    {
-      "id": "vector-search",
-      "title": "Building AI-Powered Search with MongoDB Vector Search",
-      "issuer": "MongoDB",
-      "date": "June 26, 2025",
-      "image": "/img/certificate-vector-serach.png",
-      "url": "https://www.credly.com/go/8orF3WqT"
-    },
-    {
-      "id": "rag-applications",
-      "title": "Building RAG Apps Using MongoDB",
-      "issuer": "MongoDB",
-      "date": "June 26, 2025",
-      "image": "/img/certificate-rag-applications.png",
-      "url": "https://www.credly.com/go/0PP7pMZ0"
-    },
-    {
-      "id": "llm-engineering",
       "title": "LLM Engineering: Master AI, Large Language Models & Agents",
       "issuer": "Udemy",
       "date": "June 8, 2025",
-      "image": "/img/certificate-llm-engineering.png",
-      "url": "http://ude.my/UC-6b457d1f-c16b-44eb-9048-8bf6021c1523"
+      "note": "",
+      "url": "http://ude.my/UC-6b457d1f-c16b-44eb-9048-8bf6021c1523",
+      "image": "/img/certificates/llm-engineering.webp"
     },
     {
-      "id": "js-dsa-freecodecamp",
-      "title": "Legacy JavaScript Algorithms and Data Structures",
-      "issuer": "freeCodeCamp",
-      "date": "January 17, 2021",
-      "image": "/img/certificate-js-dsa.png",
-      "url": "https://freecodecamp.org/certification/kritagyakhandelwal/javascript-algorithms-and-data-structures"
+      "title": "Google Kick Start 2022, Round C",
+      "issuer": "Google Coding Competitions",
+      "date": "May 29, 2022",
+      "note": "",
+      "url": "https://codingcompetitions.withgoogle.com/kickstart/certificate/summary/00000000008caba4",
+      "image": "/img/certificates/google-kickstart.webp"
     },
     {
-      "id": "summer-of-code-iiit-una",
       "title": "Summer of Code with IIIT Una",
       "issuer": "Coding Ninjas / IIIT Una",
       "date": "June 12, 2020",
-      "image": "/img/certificate-summer-of-code.png",
-      "url": "https://ninjasfiles.s3.amazonaws.com/certificate_of_event_summer_of_code_with_iiit_una_-1804190271020638240_1057231.pdf?utm_source=sendinblue&utm_campaign=Coding_Event_certificate_template_5&utm_medium=email"
+      "note": "7th place, 539 of 630",
+      "url": "https://ninjasfiles.s3.amazonaws.com/certificate_of_event_summer_of_code_with_iiit_una_-1804190271020638240_1057231.pdf",
+      "image": "/img/certificates/summer-of-code.webp"
     },
     {
-      "id": "hackerrank-problem-solving",
+      "title": "Building AI-Powered Search with MongoDB Vector Search",
+      "issuer": "MongoDB",
+      "date": "June 26, 2025",
+      "note": "",
+      "url": "https://www.credly.com/go/8orF3WqT",
+      "image": "/img/certificates/vector-serach.webp"
+    },
+    {
+      "title": "Building RAG Apps Using MongoDB",
+      "issuer": "MongoDB",
+      "date": "June 26, 2025",
+      "note": "",
+      "url": "https://www.credly.com/go/0PP7pMZ0",
+      "image": "/img/certificates/rag-applications.webp"
+    },
+    {
       "title": "Problem Solving (Intermediate)",
       "issuer": "HackerRank",
       "date": "July 3, 2020",
-      "image": "/img/certificate-hackerrank-problem-solving.png",
-      "url": "https://www.hackerrank.com/certificates/e57ed64cd6d7"
+      "note": "",
+      "url": "https://www.hackerrank.com/certificates/e57ed64cd6d7",
+      "image": "/img/certificates/hackerrank-problem-solving.webp"
+    },
+    {
+      "title": "Legacy JavaScript Algorithms and Data Structures",
+      "issuer": "freeCodeCamp",
+      "date": "January 17, 2021",
+      "note": "",
+      "url": "https://freecodecamp.org/certification/kritagyakhandelwal/javascript-algorithms-and-data-structures",
+      "image": "/img/certificates/js-dsa.webp"
+    }
+  ],
+  "social": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/kritagya-khandelwal"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/kritagya-khandelwal/"
+    },
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/kritagyakhandelwal/"
+    },
+    {
+      "label": "Twitter",
+      "url": "https://x.com/erraticwonderer"
+    },
+    {
+      "label": "Facebook",
+      "url": "https://www.facebook.com/kritagya.khandelwal"
+    },
+    {
+      "label": "AngelList",
+      "url": "https://angel.co/kritagya-khandelwal"
+    },
+    {
+      "label": "Medium",
+      "url": "https://medium.com/@kritagya.0398"
     }
   ]
-} 
+}
