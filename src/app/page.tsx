@@ -3,25 +3,17 @@ import dynamic from 'next/dynamic';
 import { figures } from '@/components/Figures';
 import JumpLinks from '@/components/JumpLinks';
 import Scene from '@/components/Scene';
+import SiteNav from '@/components/SiteNav';
 import ThemeToggle from '@/components/ThemeToggle';
 import Timeline from '@/components/Timeline';
 import { config } from '@/config';
-import { projectId, roleId } from '@/lib/anchors';
+import { nav, projectId, roleId } from '@/lib/anchors';
 import data from '@/data/portfolio.json';
 import portrait from '../../public/img/portrait.jpg';
 
 const ChatWidget = config.features.chat
   ? dynamic(() => import('@/components/features/ChatWidget'))
   : null;
-
-const nav = [
-  ['Work', '#work'],
-  ['Experience', '#experience'],
-  ['Projects', '#projects'],
-  ['Skills', '#skills'],
-  ['Writing', '#writing'],
-  ['Certificates', '#certificates'],
-];
 
 // Regenerate daily so the current role's span reaches today.
 export const revalidate = 86400;
@@ -167,9 +159,13 @@ const heading = 'display text-[clamp(2.6rem,4.2vw,4.5rem)] text-ink';
 export default function Home() {
   return (
     <>
-      <div className="grid lg:min-h-svh lg:grid-cols-[7fr_5fr]">
+      <SiteNav name={data.name} />
+      <div id="top" className="grid lg:min-h-svh lg:grid-cols-[7fr_5fr]">
         <div className="wrap flex flex-col pb-10">
-          <header className="flex items-start justify-between gap-6 py-6">
+          <header
+            id="hero-nav"
+            className="flex items-start justify-between gap-6 py-6"
+          >
             <nav
               aria-label="Sections"
               className="flex flex-wrap gap-x-5 gap-y-1 font-medium"
@@ -197,6 +193,13 @@ export default function Home() {
             <p className="mt-8 max-w-[31rem] text-xl font-medium leading-snug lg:text-2xl">
               {data.intro[0]}
             </p>
+            <ul className="mt-5 space-y-1.5 text-lg leading-snug">
+              {data.proof.map((line) => (
+                <li key={line}>
+                  <Linked text={line} />
+                </li>
+              ))}
+            </ul>
             <p className="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-lg font-medium">
               <Out href={data.resume}>Résumé</Out>
               <a href={`mailto:${data.email}`} className="link">

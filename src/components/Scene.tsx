@@ -28,7 +28,7 @@ export default function Scene({
       const box = el.getBoundingClientRect();
       const view = window.innerHeight;
       // Starts as the section fills most of the screen, ends with time to read.
-      const raw = (view * 0.35 - box.top) / (box.height - view * 0.95);
+      const raw = (view * 0.25 - box.top) / (box.height - view * 0.83);
       const goal = Math.min(1, Math.max(0, raw));
       const next = shown < 0 || Math.abs(goal - shown) < 0.001 ? goal : shown + (goal - shown) * 0.16;
       if (next !== shown) {

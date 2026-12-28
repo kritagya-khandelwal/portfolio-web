@@ -57,6 +57,35 @@
     @apply underline decoration-2 underline-offset-[5px] hover:decoration-hot;
   }
 
+  /* See SiteNav.tsx */
+  .site-nav {
+    @apply fixed inset-x-0 top-0 z-20 flex h-14 items-center justify-between gap-8 border-b-2 border-faint bg-paper;
+    transform: translateY(-100%);
+    visibility: hidden;
+  }
+
+  .site-nav.shown {
+    transform: none;
+    visibility: visible;
+  }
+
+  .site-nav-links {
+    @apply relative flex h-full gap-x-6 overflow-x-auto font-medium;
+    scrollbar-width: none;
+  }
+
+  .site-nav-links a {
+    @apply flex h-full items-center border-y-4 border-transparent hover:border-b-faint;
+  }
+
+  .site-nav-links a[aria-current] {
+    @apply border-b-hot font-semibold;
+  }
+
+  .site-nav-links a:focus-visible {
+    outline-offset: -3px;
+  }
+
   .theme-toggle {
     @apply inline-flex items-center gap-2 font-medium underline-offset-4 hover:underline;
   }
@@ -90,7 +119,7 @@
   }
 
   .scene-pin {
-    @apply flex min-h-svh flex-col justify-center gap-6 py-10 lg:grid lg:grid-cols-[4fr_7fr] lg:items-center lg:gap-[4vw] lg:py-0;
+    @apply flex min-h-svh flex-col justify-center gap-6 pb-6 pt-16 lg:grid lg:grid-cols-[4fr_7fr] lg:items-center lg:gap-[4vw] lg:py-0;
   }
 
   .scene-figure {
@@ -127,7 +156,11 @@
     transform-box: fill-box;
     transform-origin: left;
     transform: scaleX(calc(1 - var(--t) * (1 - var(--to))));
-    fill: color-mix(in srgb, var(--ink), var(--hot) calc(clamp(0, (var(--t) - 0.9) * 10, 1) * 100%));
+    fill: color-mix(
+      in srgb,
+      var(--ink),
+      var(--hot) calc(clamp(0, (var(--t) - 0.9) * 10, 1) * 100%)
+    );
   }
 
   .fig-count {
@@ -156,12 +189,19 @@
   .go-through {
     --in: clamp(0, var(--t) * 4, 1);
     --out: clamp(0, var(--t) * 4 - 3, 1);
-    transform: translate(calc(var(--t) * 560px), calc((var(--in) - var(--out)) * var(--mid)));
+    transform: translate(
+      calc(var(--t) * 560px),
+      calc((var(--in) - var(--out)) * var(--mid))
+    );
   }
 
   .go-tint {
     --t: inherit;
-    fill: color-mix(in srgb, var(--ink), var(--hot) calc(clamp(0, (var(--t) - 0.5) * 40, 1) * 100%));
+    fill: color-mix(
+      in srgb,
+      var(--ink),
+      var(--hot) calc(clamp(0, (var(--t) - 0.5) * 40, 1) * 100%)
+    );
   }
 
   .go-stretch {
@@ -218,13 +258,9 @@
     @apply underline decoration-2 underline-offset-4;
   }
 
-  .timeline-heading {
-    @apply mb-2 mt-8 inline-block bg-panel pr-3 text-xl font-semibold;
-  }
-
   /* Where a timeline link lands */
   .entry {
-    scroll-margin-top: 3rem;
+    scroll-margin-top: 5rem;
     outline: none;
   }
 
@@ -246,6 +282,11 @@
     @apply mt-14 inline-flex cursor-pointer list-none border-2 border-ink px-5 py-3 text-lg font-semibold hover:bg-ink hover:text-paper;
   }
 
+  /* Sits on top of the year lines */
+  .timeline .more > summary {
+    @apply my-6 bg-panel text-base hover:bg-ink;
+  }
+
   .more > summary::-webkit-details-marker {
     display: none;
   }
@@ -254,7 +295,6 @@
   .more[open] .all {
     display: none;
   }
-
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -289,8 +329,14 @@
 }
 
 @media (prefers-reduced-motion: no-preference) {
+  .site-nav {
+    transition:
+      transform 200ms ease-out,
+      visibility 200ms;
+  }
+
   .scene {
-    height: 260svh;
+    height: 180svh;
   }
 
   .scene-pin {

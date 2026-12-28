@@ -55,6 +55,7 @@ export default function Timeline() {
           <span className="timeline-label" style={left ? { right: `${100 - at(from)}%` } : { left: `${at(to)}%` }}>
             {item.label}
             {item.detail && <span className="max-sm:hidden">, {item.detail}</span>}
+            {item.detail?.startsWith('Senior') && <span className="sm:hidden">, Senior</span>}
           </span>
         </a>
       </li>
@@ -76,24 +77,30 @@ export default function Timeline() {
         ))}
         <div className="relative pt-12">
           <ul aria-label="Roles">{roles.map((item) => row(item, false))}</ul>
-          <p className="timeline-heading">Projects</p>
-          <ul aria-label="Projects">{projects.map((item) => row(item, true))}</ul>
+          <details className="more">
+            <summary>
+              <span className="all">Show projects</span>
+              <span className="less">Hide projects</span>
+            </summary>
+            <ul aria-label="Projects">{projects.map((item) => row(item, true))}</ul>
+            <p className="relative mt-4 bg-panel">
+              Diamonds mark projects by their earliest dated record.
+              {undated.length > 0 && (
+                <>
+                  {' '}
+                  Not dated yet:{' '}
+                  {undated.map((p) => (
+                    <a key={p.title} href={`#${projectId(p.title)}`} className="link font-medium">
+                      {p.title}
+                    </a>
+                  ))}
+                </>
+              )}
+            </p>
+          </details>
         </div>
       </div>
-      <p className="mt-4">
-        Select a row to read about it. Diamonds mark projects by their earliest dated record.
-        {undated.length > 0 && (
-          <>
-            {' '}
-            Not dated yet:{' '}
-            {undated.map((p) => (
-              <a key={p.title} href={`#${projectId(p.title)}`} className="link font-medium">
-                {p.title}
-              </a>
-            ))}
-          </>
-        )}
-      </p>
+      <p className="mt-4">Select a row to read about it.</p>
     </>
   );
 }

@@ -3,6 +3,10 @@
   "title": "Senior Software Engineer",
   "location": "India",
   "email": "kritagya.0398@gmail.com",
+  "proof": [
+    "[2.5 million loans analyzed in 7 minutes](#analytics-lake)",
+    "[Loan filtering cut from 3000ms to 350ms](#loan-filtering)"
+  ],
   "resume": "https://drive.google.com/file/d/1ydSBx3cQQCHmzGFat32mUauRVVMkRAk6/view",
   "intro": [
     "I'm a senior software engineer at Yubi, where I build backend platforms for lending: bulk processing, data aggregation, and the context layer behind our AI agents.",
@@ -335,8 +339,8 @@
   "skills": [
     {
       "title": "Backend",
-      "description": "My main work. Java, Python, JavaScript and Ruby, with Spring Boot, FastAPI, Express and Rails.",
-      "tools": "Java, Python, Ruby, Spring Boot, FastAPI, Express, Rails, Temporal, GraphQL"
+      "description": "My main work: microservices, bulk processing and data aggregation.",
+      "tools": "Java, Python, JavaScript, Ruby, Spring Boot, FastAPI, Express, Rails, Temporal, GraphQL"
     },
     {
       "title": "Data and messaging",
@@ -345,22 +349,22 @@
     },
     {
       "title": "AI and agents",
-      "description": "From neural networks and genetic algorithms in college to agentic systems at work.",
+      "description": "Agentic systems at work. In college, AIs that learned to find food and play games.",
       "tools": "LangGraph, FastMCP, Claude Code, RAG, neural networks, genetic algorithms"
     },
     {
       "title": "Frontend",
-      "description": "Vanilla JavaScript and jQuery first, then React. I use it to present my side projects.",
+      "description": "For side projects, and the real-time platform I built at GrowthGear.",
       "tools": "JavaScript, React, jQuery, Socket.io"
     },
     {
       "title": "Mobile",
-      "description": "A flight booking app for Smart India Hackathon 2019 and a music player, in Java and Kotlin, with some React Native.",
+      "description": "A flight booking app for Smart India Hackathon 2019, and a music player.",
       "tools": "Java, Kotlin, Android, React Native"
     },
     {
       "title": "3D and games",
-      "description": "A digital copy of my hostel, with levels in Unreal Engine and models in Blender.",
+      "description": "A walkable copy of my college hostel, and a multiplayer card game.",
       "tools": "Unreal Engine, Blender, Pygame, C++"
     },
     {
