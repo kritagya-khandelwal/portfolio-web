@@ -11,7 +11,7 @@ export async function POST(request: NextRequest) {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
-        'X-Forwarded-For': request.ip || request.headers.get('x-forwarded-for') || 'unknown',
+        'X-Forwarded-For': request.headers.get('x-real-ip') || request.headers.get('x-forwarded-for') || 'unknown',
         'User-Agent': request.headers.get('user-agent') || 'unknown',
       },
     });
