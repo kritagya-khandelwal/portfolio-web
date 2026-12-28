@@ -86,7 +86,7 @@
   /* Pinned scenes: see Scene.tsx and Figures.tsx */
   .scene {
     --p: 1;
-    @apply relative;
+    @apply relative outline-none;
   }
 
   .scene-pin {

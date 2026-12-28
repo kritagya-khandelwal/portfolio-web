@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import dynamic from 'next/dynamic';
 import { figures } from '@/components/Figures';
+import JumpLinks from '@/components/JumpLinks';
 import Scene from '@/components/Scene';
 import ThemeToggle from '@/components/ThemeToggle';
 import Timeline from '@/components/Timeline';
@@ -42,6 +43,20 @@ function Out({ href, children }: { href: string; children: React.ReactNode }) {
       {children}
     </a>
   );
+}
+
+// Turns [text](#id) in the data into links to that work or project on the page.
+function Linked({ text }: { text: string }) {
+  return text.split(/(\[[^\]]+\]\(#[^)]+\))/).map((part, i) => {
+    const link = part.match(/^\[(.+)\]\((#.+)\)$/);
+    return link ? (
+      <a key={i} href={link[2]} className="link">
+        {link[1]}
+      </a>
+    ) : (
+      part
+    );
+  });
 }
 
 function ProjectText({ project }: { project: Project }) {
@@ -89,7 +104,12 @@ function ProjectGrid({ items }: { items: Project[] }) {
   return (
     <ul className="grid gap-x-10 gap-y-16 md:grid-cols-2">
       {items.map((project) => (
-        <li key={project.title} id={projectId(project.title)} tabIndex={-1} className="entry">
+        <li
+          key={project.title}
+          id={projectId(project.title)}
+          tabIndex={-1}
+          className="entry"
+        >
           {project.image && (
             <a
               href={project.links[0].url}
@@ -150,20 +170,20 @@ export default function Home() {
       <div className="grid lg:min-h-svh lg:grid-cols-[7fr_5fr]">
         <div className="wrap flex flex-col pb-10">
           <header className="flex items-start justify-between gap-6 py-6">
-          <nav
-            aria-label="Sections"
-            className="flex flex-wrap gap-x-5 gap-y-1 font-medium"
-          >
-            {nav.map(([label, href]) => (
-              <a
-                key={href}
-                href={href}
-                className="underline-offset-4 hover:underline"
-              >
-                {label}
-              </a>
-            ))}
-          </nav>
+            <nav
+              aria-label="Sections"
+              className="flex flex-wrap gap-x-5 gap-y-1 font-medium"
+            >
+              {nav.map(([label, href]) => (
+                <a
+                  key={href}
+                  href={href}
+                  className="underline-offset-4 hover:underline"
+                >
+                  {label}
+                </a>
+              ))}
+            </nav>
             <ThemeToggle />
           </header>
           <div className="mt-8 lg:my-auto">
@@ -209,7 +229,8 @@ export default function Home() {
           const Figure = figures[i];
           return (
             <Scene
-              key={item.title}
+              key={item.id}
+              id={item.id}
               text={
                 <>
                   <h3 className="display text-balance text-[clamp(2.6rem,5vw,6.5rem)] text-ink">
@@ -229,56 +250,63 @@ export default function Home() {
       <main>
         <section id="experience" className="wrap bg-panel py-28">
           <h2 className={heading}>Experience</h2>
-          <Timeline />
-          <ol className="mt-16 space-y-20">
-            {data.experience.map((job) => (
-              <li
-                key={job.duration}
-                id={roleId(job.company, job.start)}
-                tabIndex={-1}
-                className="entry grid gap-x-10 gap-y-5 lg:grid-cols-[21rem_1fr]"
-              >
-                <p className="text-lg">{job.duration}</p>
-                <div className="max-w-[42rem]">
-                  <h3 className="text-2xl font-semibold leading-tight">
-                    {job.position}, <Out href={job.url}>{job.company}</Out>
-                  </h3>
-                  <ul className="mt-4 space-y-2 text-lg leading-snug">
-                    {job.points.map((point) => (
-                      <li key={point}>{point}</li>
-                    ))}
-                  </ul>
-                  <p className="mt-4">
-                    <span className="font-semibold">Built with</span> {job.tech}
-                  </p>
-                </div>
-              </li>
-            ))}
-          </ol>
-          <More count={data.internships.length} noun="internships">
-            <ol className="space-y-16">
-              {data.internships.map((item) => (
+          <JumpLinks>
+            <Timeline />
+            <ol className="mt-16 space-y-20">
+              {data.experience.map((job) => (
                 <li
-                  key={item.company}
-                  id={roleId(item.company, item.start)}
+                  key={job.duration}
+                  id={roleId(job.company, job.start)}
                   tabIndex={-1}
-                  className="entry grid gap-x-10 gap-y-4 lg:grid-cols-[21rem_1fr]"
+                  className="entry grid gap-x-10 gap-y-5 lg:grid-cols-[21rem_1fr]"
                 >
-                  <p className="text-lg">{item.duration}</p>
+                  <p className="text-lg">{job.duration}</p>
                   <div className="max-w-[42rem]">
-                    <h3 className="text-xl font-semibold leading-tight">
-                      Intern, <Out href={item.url}>{item.company}</Out>
+                    <h3 className="text-2xl font-semibold leading-tight">
+                      {job.position}, <Out href={job.url}>{job.company}</Out>
                     </h3>
-                    <p className="mt-3 text-lg leading-snug">{item.summary}</p>
-                    <p className="mt-3">
+                    <ul className="mt-4 space-y-2 text-lg leading-snug">
+                      {job.points.map((point) => (
+                        <li key={point}>
+                          <Linked text={point} />
+                        </li>
+                      ))}
+                    </ul>
+                    <p className="mt-4">
                       <span className="font-semibold">Built with</span>{' '}
-                      {item.tech}
+                      {job.tech}
                     </p>
                   </div>
                 </li>
               ))}
             </ol>
-          </More>
+            <More count={data.internships.length} noun="internships">
+              <ol className="space-y-16">
+                {data.internships.map((item) => (
+                  <li
+                    key={item.company}
+                    id={roleId(item.company, item.start)}
+                    tabIndex={-1}
+                    className="entry grid gap-x-10 gap-y-4 lg:grid-cols-[21rem_1fr]"
+                  >
+                    <p className="text-lg">{item.duration}</p>
+                    <div className="max-w-[42rem]">
+                      <h3 className="text-xl font-semibold leading-tight">
+                        Intern, <Out href={item.url}>{item.company}</Out>
+                      </h3>
+                      <p className="mt-3 text-lg leading-snug">
+                        <Linked text={item.summary} />
+                      </p>
+                      <p className="mt-3">
+                        <span className="font-semibold">Built with</span>{' '}
+                        {item.tech}
+                      </p>
+                    </div>
+                  </li>
+                ))}
+              </ol>
+            </More>
+          </JumpLinks>
         </section>
 
         <section id="projects" className="wrap py-28">

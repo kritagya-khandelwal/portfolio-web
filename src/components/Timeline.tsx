@@ -1,4 +1,3 @@
-import JumpLinks from '@/components/JumpLinks';
 import data from '@/data/portfolio.json';
 import { projectId, roleId } from '@/lib/anchors';
 
@@ -63,7 +62,7 @@ export default function Timeline() {
   };
 
   return (
-    <JumpLinks>
+    <>
       <div className="timeline">
         {years.map((y) => (
           <span
@@ -95,6 +94,6 @@ export default function Timeline() {
           </>
         )}
       </p>
-    </JumpLinks>
+    </>
   );
 }

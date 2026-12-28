@@ -24,22 +24,27 @@
   ],
   "work": [
     {
+      "id": "loan-filtering",
       "title": "Loan filtering went from 3000ms to 350ms",
       "description": "I re-engineered how loans are filtered. At P95 it is now more than 8x faster, which unblocked same-day processing for over 10,000 loans."
     },
     {
+      "id": "analytics-lake",
       "title": "Analytics Lake crunches 2.5 million loans in 7 minutes",
       "description": "Heavy fintech analytics, computed on the fly over data spread across more than 50 microservices. The data is hydrated in batches into Parquet files on S3, and DuckDB queries them on demand."
     },
     {
+      "id": "bulk-framework",
       "title": "Bulk Framework runs CSVs with millions of rows",
       "description": "Built on Temporal, so multi-million-row requests finish reliably. Together with Data Collator, it powers more than 10 services across 3 teams."
     },
     {
+      "id": "context-graph",
       "title": "Context Graph made debugging 3x faster",
       "description": "It is the context layer behind Yubi's agentic systems, and production issues are now debugged three times as fast."
     },
     {
+      "id": "data-collator",
       "title": "Data Collator combines data from 25+ services",
       "description": "An aggregation engine that processes millions of rows across more than 25 microservices."
     }
@@ -51,11 +56,11 @@
       "position": "Senior Software Engineer",
       "duration": "Oct 2023 – Present",
       "points": [
-        "Built the Context Graph layer that powers our agentic systems and made production debugging 3x faster.",
-        "Designed the Bulk Framework, which runs multi-million-row CSV requests reliably on Temporal.",
-        "Built Data Collator, an aggregation engine for millions of rows across 25+ microservices.",
-        "Built Analytics Lake, which runs on-the-fly analytics across 2.5 million loans in 7 minutes: data from 50+ microservices is hydrated in batches into Parquet on S3, and DuckDB queries it.",
-        "Re-engineered loan filtering from 3000ms to 350ms at P95, unblocking same-day processing for 10,000+ loans.",
+        "Built the [Context Graph](#context-graph) layer that powers our agentic systems and made production debugging 3x faster.",
+        "Designed the [Bulk Framework](#bulk-framework), which runs multi-million-row CSV requests reliably on Temporal.",
+        "Built [Data Collator](#data-collator), an aggregation engine for millions of rows across 25+ microservices.",
+        "Built [Analytics Lake](#analytics-lake), which runs on-the-fly analytics across 2.5 million loans in 7 minutes: data from 50+ microservices is hydrated in batches into Parquet on S3, and DuckDB queries it.",
+        "Re-engineered [loan filtering](#loan-filtering) from 3000ms to 350ms at P95, unblocking same-day processing for 10,000+ loans.",
         "Bulk Framework and Data Collator now power 10+ services across 3 teams.",
         "Work on agentic layers for org-wide AI integration.",
         "Run internal tech talks to spread the practices behind these systems."
@@ -94,7 +99,7 @@
   "internships": [
     {
       "company": "GrowthGear",
-      "summary": "Built the frontend in React with real-time communication over Socket.io, and the REST APIs in Node.js, Express and MongoDB.",
+      "summary": "Built the frontend in React with [real-time communication](#project-real-time-communication-platform) over Socket.io, and the REST APIs in Node.js, Express and MongoDB.",
       "duration": "Dec 2020 – May 2021",
       "start": "2020-12",
       "end": "2021-05",
@@ -103,7 +108,7 @@
     },
     {
       "company": "Destiny Design",
-      "summary": "Worked full stack on a Facebook Instant Game from scratch: the frontend, the Messenger integration, and a webhook deployed on AWS EC2. It went live for public users.",
+      "summary": "Worked full stack on a [Facebook Instant Game](#project-facebook-instant-game) from scratch: the frontend, the Messenger integration, and a webhook deployed on AWS EC2. It went live for public users.",
       "duration": "Jun – Jul 2020",
       "start": "2020-06",
       "end": "2020-07",
@@ -112,7 +117,7 @@
     },
     {
       "company": "Airtel",
-      "summary": "Worked on physical RHEL servers: automated OS installs, synced mount points between servers for critical backups, and set up Apache.",
+      "summary": "Worked on [physical RHEL servers](#project-rhel-server-management): automated OS installs, synced mount points between servers for critical backups, and set up Apache.",
       "duration": "Jun – Jul 2019",
       "start": "2019-06",
       "end": "2019-07",

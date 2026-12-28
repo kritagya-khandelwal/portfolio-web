@@ -5,7 +5,15 @@ import { useEffect, useRef } from 'react';
 // A pinned section. Scrolling through it moves --p from 0 to 1, and the figure
 // inside is drawn entirely from that value, so it plays forwards and backwards.
 // Without JavaScript or with reduced motion, --p stays at 1: the finished figure.
-export default function Scene({ text, figure }: { text: React.ReactNode; figure: React.ReactNode }) {
+export default function Scene({
+  id,
+  text,
+  figure,
+}: {
+  id: string;
+  text: React.ReactNode;
+  figure: React.ReactNode;
+}) {
   const ref = useRef<HTMLElement>(null);
 
   useEffect(() => {
@@ -49,7 +57,7 @@ export default function Scene({ text, figure }: { text: React.ReactNode; figure:
   }, []);
 
   return (
-    <section ref={ref} className="scene">
+    <section ref={ref} id={id} tabIndex={-1} className="scene">
       <div className="scene-pin wrap">
         <div className="scene-text">{text}</div>
         <div className="scene-figure">{figure}</div>

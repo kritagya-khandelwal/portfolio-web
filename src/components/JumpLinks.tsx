@@ -2,8 +2,8 @@
 
 import { useEffect, useRef } from 'react';
 
-// Links inside this wrapper jump to an entry further down the page, opening the
-// "Show more" list that holds it and marking where you landed.
+// Links inside this wrapper jump to a work scene or an entry on the page, opening
+// the "Show more" list that holds an entry and marking where you landed.
 export default function JumpLinks({ children }: { children: React.ReactNode }) {
   const ref = useRef<HTMLDivElement>(null);
 
@@ -13,7 +13,7 @@ export default function JumpLinks({ children }: { children: React.ReactNode }) {
 
     const go = (hash: string) => {
       const target = document.getElementById(decodeURIComponent(hash.slice(1)));
-      if (!target?.classList.contains('entry')) return false;
+      if (!target?.matches('.entry, .scene')) return false;
       const list = target.closest('details');
       if (list && !list.open) {
         // Open at once: scrolling to something still unfolding would miss it.
